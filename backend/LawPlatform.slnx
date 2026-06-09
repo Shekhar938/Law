@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LawPlatform.API/LawPlatform.API.csproj" />
+  <Project Path="LawPlatform.Application/LawPlatform.Application.csproj" />
+  <Project Path="LawPlatform.Domain/LawPlatform.Domain.csproj" />
+  <Project Path="LawPlatform.Infrastructure/LawPlatform.Infrastructure.csproj" />
+</Solution>
